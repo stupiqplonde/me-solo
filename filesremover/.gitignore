@@ -1,0 +1,6 @@
+build/
+build-cmake/
+trash_backup/
+*.obj
+*.pdb
+*.ilk
