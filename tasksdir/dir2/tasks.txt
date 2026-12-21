@@ -1,0 +1,7 @@
+SUM 10 20 30 40
+SORT 9 2 7 1 5
+MAX 4 18 9 22 7
+MIN 4 18 9 -5 7
+AVG 10 20 30 40
+REV hello_cpp
+MUL 6 7
